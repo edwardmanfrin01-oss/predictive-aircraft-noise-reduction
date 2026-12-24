@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+recordings/*.part
+recordings/*.mp3
+recordings/*.wav
