@@ -48,7 +48,7 @@ benchmarking, testing and documentation. The code is available under the
 ## Reproduction
 
 Tested on Windows with Python 3.13, NumPy 2.2.5 and SoundFile 0.13.1.
-Use English throughout the project and keep all Python files in src/.
+Keep all Python files in src/.
 
     python -m pip install numpy==2.2.5 soundfile==0.13.1
     python -m unittest discover -s src
